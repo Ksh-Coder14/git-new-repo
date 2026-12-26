@@ -9,7 +9,8 @@ h1{font-size:2.4rem;margin:0 0 .6rem}h2{font-size:1.5rem;margin:2.2rem 0 .6rem}h
 .who{display:flex;flex-direction:column}.who span{color:var(--mute);font-size:.9rem}
 nav{display:flex;flex-direction:column;gap:.2rem}nav a{color:var(--ink);text-decoration:none;padding:.45rem .7rem;border-left:3px solid transparent}
 nav a:hover{background:var(--card)}nav a.active{border-color:var(--acc);color:var(--acc);font-weight:600}
-#menu{display:none}main{padding:3rem clamp(1.2rem,5vw,4rem);max-width:900px}
+#menu{display:none}main a:not(.btn){color:var(--acc);font-weight:600}main a:not(.btn):hover{color:var(--accd)}
+main{padding:3rem clamp(1.2rem,5vw,4rem);max-width:900px}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .hero{padding:2rem 0 1rem}.hero h1{font-size:clamp(2.8rem,8vw,4.8rem)}.lead{color:var(--mute);margin:0}.role{font-size:1.3rem;color:var(--acc);font-weight:600}
 #role::after{content:"|";margin-left:2px;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
